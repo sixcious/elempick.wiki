@@ -1,6 +1,6 @@
 ![elment-picker](https://github.com/user-attachments/assets/d1424822-0e03-41c9-a9eb-baaa2cbafb0c)
 
-The Element Picker (EP) lets you pick an element on the page and then it generates a [Path](https://github.com/sixcious/infy-scroll/wiki/Paths) to it — specifically, a CSS Selector or XPath expression.
+The Element Picker (EP) lets you pick an element on the page and then it generates a [Path](https://github.com/sixcious/elempick/wiki/Paths) to it — specifically, a CSS Selector or XPath expression.
 
 ## Basic Tips
 - You can zoom out via `CTRL -` to make the EP Window take up a smaller space on the page and zoom back in `CTRL 0` or `CTRL +` when done. You can also use this to gauge how big an element is if it's taking up more vertical space on your screen.
@@ -13,7 +13,7 @@ Click the Clipboard Button next to the Selector or XPath to copy it. You can the
 One of ElemPick's Special features is that it can auto-copy the path to your clipboard on each click. Click the OPTIONS > ABOUT SPECIAL Button to find out more.
 
 ## Understanding Paths
-While optional, to make the most out of using the EP, it's recommended to learn how to construct paths manually. This way, you can edit the generated path to something that might work better across multiple pages. View the [Paths](https://github.com/sixcious/infy-scroll/wiki/Paths) section to learn more.
+While optional, to make the most out of using the EP, it's recommended to learn how to construct paths manually. This way, you can edit the generated path to something that might work better across multiple pages. View the [Paths](https://github.com/sixcious/elempick/wiki/Paths) section to learn more.
 
 ## Traversing the DOM
 The Up, Down, Right, and Left Arrow Buttons allow you to target a nearby element that you may have trouble clicking on. Take note of the elements' tag names to help you decide which element you want to target.
