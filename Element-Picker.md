@@ -50,10 +50,3 @@ Almost always, Selector and XPath expressions will display in the normal color. 
 
 #### A note about SVG Elements and XPath
 If you see a red or orange color, it's usually going to be when you're using XPath and when picking [SVG Elements](https://developer.mozilla.org/en-US/docs/Web/SVG/Element). The reason is because they belong to a different namespace URI. So, the solution is instead of writing `//svg`, write `//*[name()='svg']`. Currently, the `svg`, `path`, and `use` elements are handled this way internally in the Element Picker (for the Internal Algorithm; Chromium's doesn't do this), but for brevity, less common svg elements like `animate` or `circle` are not. If you need a working path for all SVG elements you can manually modify the path to add in the `name()` to them as described above (or just switch to using Selector as your path type).
-
-## Multiple Document Contexts (Infy Scroll Only)
-Important: If Infy Scroll has already activated itself and appended pages, you'll want to make note of this.
-
-Note that the Element Picker is providing the path to the element based on the visible (main) document you're interacting with. Behind the scenes, in Infy Scroll, when it's reporting whether the `Next Link Path` works or not in the UI Window, it's actually only checking the latest page's document that was fetched, not the visible document you're viewing.
-
-For example, say Infy has already appended Page 2 and you then try using the EP. The EP might generate a working path for the next link using the visible document that starts with something like `#infy-scroll-page-2 >`, which obviously isn't going to work with the latest page's document. In most cases, with some slight editing, you should be able to make it work by just removing the "infy-scroll" specific part of the path. If not, you can try turning Infy Scroll off and reload the page so that you start with the document in an unaltered state.
