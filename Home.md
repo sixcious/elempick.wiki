@@ -1,7 +1,7 @@
 Welcome to the ElemPick Help Guide!
 
 ### Getting Started
-1. Learn the [Basics on how to use ElemPick](https://github.com/sixcious/elempick/wiki/Basics)
+1. Learn how to use the [Element Picker](https://github.com/sixcious/elempick/wiki/Element-Picker)
 2. Learn about [Selectors and XPath](https://github.com/sixcious/elempick/wiki/Paths)
 3. Allow Access to [Private or Incognito Windows](https://github.com/sixcious/elempick/wiki/Private-Windows) or [Local Files](https://github.com/sixcious/elempick/wiki/Local-Files) **(Optional)**
 
