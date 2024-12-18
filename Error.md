@@ -38,7 +38,9 @@ If this doesn't work, please feel free to [report an issue](Home#report-an-issue
 ## E2D Your data is missing
 This error unfortunately indicates that your storage data/settings somehow got cleared or corrupted and needs to be reset. This issue is most likely to occur on Firefox, especially if you keep it disabled and try re-enabling it after a long period of time, although this is mostly based on anecdotal and emperical evidence.
 
-To fix this issue, you can try reseting your data back to the default values.
+To fix this issue, you can try reseting your data back to the default values using the below methods.
+
+ElemPick Only: Because ElemPick doesn't have an Options Screen, if you're using ElemPick, please [uninstall and reinstall it](#last-resort-solutions).
 
 **To reset your data normally:**
 1. Go to the Options Screen
@@ -73,7 +75,7 @@ This can be caused by a variety of issues:
 If none of these solutions work, please [report an issue](Home#report-an-issue).
 
 ## E5P This is a protected page
-This error is the most common error you'll see. It occurs whenever you try invoking the app on protected browser pages, extension pages, the new tab page, or any URL in which it doesn't have permission to work on. Usually, there isn't much that can be done in this situation because the browser itself is preventing the app from working on the page. If you feel like it should be working on the page, please feel free to [report an issue](Home#report-an-issue).
+This error is the most common error you'll see. It occurs whenever you try invoking the app on protected browser pages, extension pages, error pages, the new tab page, or any URL in which it doesn't have permission to work on. This also includes missing file pages, which are considered to be protected error pages by your browser. Usually, there isn't much that can be done in this situation because the browser itself is preventing the app from working on the page. However, if you feel like it should be working on the page, please feel free to [report an issue](Home#report-an-issue).
 
 ## E0X An exception was encountered
 This error indicates that the app ran into an exception at runtime. You should be able to see the reason for the exception displayed. One possible reason might be that you tried invoking the app on a protected page, like your browser's web store (e.g. the Chrome Web Store or AMO). Sometimes, it may also be due to a bug in the app. Exceptions can be caused by a wide variety of issues so the best way to resolve this is to [report an issue](Home#report-an-issue).
