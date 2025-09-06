@@ -1,3 +1,9 @@
+## Version 3
+*Released on 09/05/2025*
+
+- Highlight will now persist upon clicking an element
+- Release notes are now shown on each version update
+
 ## Version 1.1
 *Released on 12/18/2024*
 
